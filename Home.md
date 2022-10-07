@@ -1,0 +1,1 @@
+Technical guides and documentation relevant to this repository can be found in the [PCDC documentation repository wiki](https://github.com/chicagopcdc/Documents/wiki).
